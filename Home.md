@@ -2,4 +2,4 @@ Dieses Programm soll die Übersetzung der Texte in **7 Days To Die** unterstütz
 
 ***
 
-Das kompilierte Programm findet ihr hier: [hier](https://github.com/jaegerbo/Translator4/tree/master/bin/Debug)
+Das kompilierte Programm findet ihr [hier](https://github.com/jaegerbo/Translator4/tree/master/bin/Debug)
